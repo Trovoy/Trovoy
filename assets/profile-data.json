@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-21T07:09:34.613Z",
+  "updatedAt": "2026-11-23T07:40:02.864Z",
   "source": "Public GitHub REST and GraphQL APIs",
   "projects": [
     {
@@ -23,6 +23,13 @@
   ],
   "commits": [
     {
+      "repo": "Weibo_Checkin",
+      "sha": "c8ab7019526f862ed6809066e66520b8d04bc0e7",
+      "url": "https://github.com/Trovoy/Weibo_Checkin/commit/c8ab7019526f862ed6809066e66520b8d04bc0e7",
+      "date": "2026-11-22T15:21:52Z",
+      "message": "Treat NodeSeek bot checks as unconfirmed and reuse today's check-in"
+    },
+    {
       "repo": "afterglow",
       "sha": "fbee44a2146d08f722279622739efdad098e573f",
       "url": "https://github.com/Trovoy/afterglow/commit/fbee44a2146d08f722279622739efdad098e573f",
@@ -35,26 +42,19 @@
       "url": "https://github.com/Trovoy/afterglow/commit/2e34ddfa769d385f2ffba4f3933b91b26389cee9",
       "date": "2026-11-15T04:58:02Z",
       "message": "0.4.3：新手引导、一键诊断、手机更新固件、新安装程序；GitHub 只保留零件名称"
-    },
-    {
-      "repo": "afterglow",
-      "sha": "87507cdac047dafd5a3b70c9ce3760d5d44b6d06",
-      "url": "https://github.com/Trovoy/afterglow/commit/87507cdac047dafd5a3b70c9ce3760d5d44b6d06",
-      "date": "2026-11-14T14:24:17Z",
-      "message": "0.4.2：修复下载后打不开的问题，改用单文件安装程序"
     }
   ],
   "now": {
-    "repo": "Trowoy-Rules",
-    "url": "https://github.com/Trovoy/Trowoy-Rules",
-    "sha": "f364e285d99129cee637a03d4219e3f0b6f1a0fc",
-    "date": "2026-11-20T14:31:56Z",
-    "message": "Review Claude routing reference and add registered network supplements",
+    "repo": "yuguang-updates",
+    "url": "https://github.com/Trovoy/yuguang-updates",
+    "sha": "69282b7f68d9bf32ebe02dc6b606ea60bb3ece97",
+    "date": "2026-11-23T03:51:54Z",
+    "message": "余光 Studio update feed: firmware 1.0.2",
     "week": 1
   },
   "year": {
-    "contributions": 458,
-    "active": 36,
+    "contributions": 474,
+    "active": 39,
     "longest": 20,
     "stars": 43
   }
