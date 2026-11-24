@@ -12,13 +12,13 @@
   <a href="https://lisalove.me"><code>BLOG</code></a>
 </p>
 
-<a href="https://github.com/Trovoy/yuguang-updates">
+<a href="https://github.com/Trovoy/afterglow">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/now-mobile-dark-transparent.svg">
   <source media="(max-width: 600px)" srcset="./assets/now-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/now-light-transparent.svg">
-  <img alt="Now building: yuguang-updates — 余光 Studio update feed: firmware 1.0.2 (2026-11-23, 1 commit this week)." src="./assets/now-light-transparent.svg" width="100%">
+  <img alt="Now building: afterglow — 0.4.4：修复电脑认到板子、新手引导却显示「没有检测到控制器」的问题 (2026-11-24, 2 commits this week)." src="./assets/now-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -58,7 +58,7 @@
   <source media="(max-width: 600px)" srcset="./assets/activity-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light-transparent.svg">
-  <img alt="Recent public commits: Weibo_Checkin · Treat NodeSeek bot checks as unconfirmed and reuse today&apos;s check-in · 2026-11-22; afterglow · 开源：固件、手机控制页面和 Afterglow Studio 源代码按 MIT 许可证发布 · 2026-11-18; afterglow · 0.4.3：新手引导、一键诊断、手机更新固件、新安装程序；GitHub 只保留零件名称 · 2026-11-15" src="./assets/activity-light-transparent.svg" width="100%">
+  <img alt="Recent public commits: afterglow · 0.4.4：修复电脑认到板子、新手引导却显示「没有检测到控制器」的问题 · 2026-11-24; Weibo_Checkin · Treat NodeSeek bot checks as unconfirmed and reuse today&apos;s check-in · 2026-11-22; afterglow · 开源：固件、手机控制页面和 Afterglow Studio 源代码按 MIT 许可证发布 · 2026-11-18" src="./assets/activity-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -73,7 +73,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="Last 12 months: 474 contributions, 39 active days, longest streak 20 days, 43 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="Last 12 months: 475 contributions, 40 active days, longest streak 20 days, 43 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>Building small tools.</sub></p>
