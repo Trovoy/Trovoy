@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T07:40:02.864Z",
+  "updatedAt": "2026-11-24T09:54:59.465Z",
   "source": "Public GitHub REST and GraphQL APIs",
   "projects": [
     {
@@ -23,6 +23,13 @@
   ],
   "commits": [
     {
+      "repo": "afterglow",
+      "sha": "0306cc3a6ae75356e56aeef636ef7b6bf333828d",
+      "url": "https://github.com/Trovoy/afterglow/commit/0306cc3a6ae75356e56aeef636ef7b6bf333828d",
+      "date": "2026-11-24T07:20:30Z",
+      "message": "0.4.4：修复电脑认到板子、新手引导却显示「没有检测到控制器」的问题"
+    },
+    {
       "repo": "Weibo_Checkin",
       "sha": "c8ab7019526f862ed6809066e66520b8d04bc0e7",
       "url": "https://github.com/Trovoy/Weibo_Checkin/commit/c8ab7019526f862ed6809066e66520b8d04bc0e7",
@@ -35,26 +42,19 @@
       "url": "https://github.com/Trovoy/afterglow/commit/fbee44a2146d08f722279622739efdad098e573f",
       "date": "2026-11-18T06:06:57Z",
       "message": "开源：固件、手机控制页面和 Afterglow Studio 源代码按 MIT 许可证发布"
-    },
-    {
-      "repo": "afterglow",
-      "sha": "2e34ddfa769d385f2ffba4f3933b91b26389cee9",
-      "url": "https://github.com/Trovoy/afterglow/commit/2e34ddfa769d385f2ffba4f3933b91b26389cee9",
-      "date": "2026-11-15T04:58:02Z",
-      "message": "0.4.3：新手引导、一键诊断、手机更新固件、新安装程序；GitHub 只保留零件名称"
     }
   ],
   "now": {
-    "repo": "yuguang-updates",
-    "url": "https://github.com/Trovoy/yuguang-updates",
-    "sha": "69282b7f68d9bf32ebe02dc6b606ea60bb3ece97",
-    "date": "2026-11-23T03:51:54Z",
-    "message": "余光 Studio update feed: firmware 1.0.2",
-    "week": 1
+    "repo": "afterglow",
+    "url": "https://github.com/Trovoy/afterglow",
+    "sha": "0306cc3a6ae75356e56aeef636ef7b6bf333828d",
+    "date": "2026-11-24T07:20:30Z",
+    "message": "0.4.4：修复电脑认到板子、新手引导却显示「没有检测到控制器」的问题",
+    "week": 2
   },
   "year": {
-    "contributions": 474,
-    "active": 39,
+    "contributions": 475,
+    "active": 40,
     "longest": 20,
     "stars": 43
   }
