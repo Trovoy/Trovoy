@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24T09:54:59.465Z",
+  "updatedAt": "2026-11-25T08:35:18.855Z",
   "source": "Public GitHub REST and GraphQL APIs",
   "projects": [
     {
@@ -24,6 +24,13 @@
   "commits": [
     {
       "repo": "afterglow",
+      "sha": "7576f02b036af77c5cf4e522a2a1ed2a95127189",
+      "url": "https://github.com/Trovoy/afterglow/commit/7576f02b036af77c5cf4e522a2a1ed2a95127189",
+      "date": "2026-11-24T14:22:41Z",
+      "message": "0.4.5：扫描只列 USB 串口，不再把蓝牙等虚拟串口误报成「读不到板子」"
+    },
+    {
+      "repo": "afterglow",
       "sha": "0306cc3a6ae75356e56aeef636ef7b6bf333828d",
       "url": "https://github.com/Trovoy/afterglow/commit/0306cc3a6ae75356e56aeef636ef7b6bf333828d",
       "date": "2026-11-24T07:20:30Z",
@@ -35,25 +42,18 @@
       "url": "https://github.com/Trovoy/Weibo_Checkin/commit/c8ab7019526f862ed6809066e66520b8d04bc0e7",
       "date": "2026-11-22T15:21:52Z",
       "message": "Treat NodeSeek bot checks as unconfirmed and reuse today's check-in"
-    },
-    {
-      "repo": "afterglow",
-      "sha": "fbee44a2146d08f722279622739efdad098e573f",
-      "url": "https://github.com/Trovoy/afterglow/commit/fbee44a2146d08f722279622739efdad098e573f",
-      "date": "2026-11-18T06:06:57Z",
-      "message": "开源：固件、手机控制页面和 Afterglow Studio 源代码按 MIT 许可证发布"
     }
   ],
   "now": {
     "repo": "afterglow",
     "url": "https://github.com/Trovoy/afterglow",
-    "sha": "0306cc3a6ae75356e56aeef636ef7b6bf333828d",
-    "date": "2026-11-24T07:20:30Z",
-    "message": "0.4.4：修复电脑认到板子、新手引导却显示「没有检测到控制器」的问题",
+    "sha": "7576f02b036af77c5cf4e522a2a1ed2a95127189",
+    "date": "2026-11-24T14:22:41Z",
+    "message": "0.4.5：扫描只列 USB 串口，不再把蓝牙等虚拟串口误报成「读不到板子」",
     "week": 2
   },
   "year": {
-    "contributions": 475,
+    "contributions": 476,
     "active": 40,
     "longest": 20,
     "stars": 43

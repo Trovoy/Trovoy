@@ -18,7 +18,7 @@
   <source media="(max-width: 600px)" srcset="./assets/now-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/now-light-transparent.svg">
-  <img alt="正在做：afterglow——0.4.4：修复电脑认到板子、新手引导却显示「没有检测到控制器」的问题（2026-11-24）。" src="./assets/now-light-transparent.svg" width="100%">
+  <img alt="正在做：afterglow——0.4.5：扫描只列 USB 串口，不再把蓝牙等虚拟串口误报成「读不到板子」（2026-11-24）。" src="./assets/now-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -58,7 +58,7 @@
   <source media="(max-width: 600px)" srcset="./assets/activity-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light-transparent.svg">
-  <img alt="近期公开提交：afterglow · 0.4.4：修复电脑认到板子、新手引导却显示「没有检测到控制器」的问题 · 2026-11-24; Weibo_Checkin · Treat NodeSeek bot checks as unconfirmed and reuse today&apos;s check-in · 2026-11-22; afterglow · 开源：固件、手机控制页面和 Afterglow Studio 源代码按 MIT 许可证发布 · 2026-11-18" src="./assets/activity-light-transparent.svg" width="100%">
+  <img alt="近期公开提交：afterglow · 0.4.5：扫描只列 USB 串口，不再把蓝牙等虚拟串口误报成「读不到板子」 · 2026-11-24; afterglow · 0.4.4：修复电脑认到板子、新手引导却显示「没有检测到控制器」的问题 · 2026-11-24; Weibo_Checkin · Treat NodeSeek bot checks as unconfirmed and reuse today&apos;s check-in · 2026-11-22" src="./assets/activity-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -73,7 +73,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="近 12 个月：475 次贡献，40 天有提交，最长连续 20 天，共获得 43 颗星。" src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="近 12 个月：476 次贡献，40 天有提交，最长连续 20 天，共获得 43 颗星。" src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>小工具，慢慢做。</sub></p>
