@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T08:35:18.855Z",
+  "updatedAt": "2026-11-28T07:50:18.798Z",
   "source": "Public GitHub REST and GraphQL APIs",
   "projects": [
     {
@@ -45,16 +45,16 @@
     }
   ],
   "now": {
-    "repo": "afterglow",
-    "url": "https://github.com/Trovoy/afterglow",
-    "sha": "7576f02b036af77c5cf4e522a2a1ed2a95127189",
-    "date": "2026-11-24T14:22:41Z",
-    "message": "0.4.5：扫描只列 USB 串口，不再把蓝牙等虚拟串口误报成「读不到板子」",
+    "repo": "yuguang-updates",
+    "url": "https://github.com/Trovoy/yuguang-updates",
+    "sha": "14eb17e054b8b6914d58f15c615e8b9a52b7f8aa",
+    "date": "2026-11-27T11:33:39Z",
+    "message": "Firmware 1.2.0: 13 new effects, startup light",
     "week": 2
   },
   "year": {
-    "contributions": 476,
-    "active": 40,
+    "contributions": 482,
+    "active": 41,
     "longest": 20,
     "stars": 43
   }
