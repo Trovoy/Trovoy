@@ -12,13 +12,13 @@
   <a href="https://lisalove.me"><code>BLOG</code></a>
 </p>
 
-<a href="https://github.com/Trovoy/afterglow">
+<a href="https://github.com/Trovoy/yuguang-updates">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/now-mobile-dark-transparent.svg">
   <source media="(max-width: 600px)" srcset="./assets/now-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/now-light-transparent.svg">
-  <img alt="Now building: afterglow — 0.4.5：扫描只列 USB 串口，不再把蓝牙等虚拟串口误报成「读不到板子」 (2026-11-24, 2 commits this week)." src="./assets/now-light-transparent.svg" width="100%">
+  <img alt="Now building: yuguang-updates — Firmware 1.2.0: 13 new effects, startup light (2026-11-27, 2 commits this week)." src="./assets/now-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -73,7 +73,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="Last 12 months: 476 contributions, 40 active days, longest streak 20 days, 43 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="Last 12 months: 482 contributions, 41 active days, longest streak 20 days, 43 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>Building small tools.</sub></p>
