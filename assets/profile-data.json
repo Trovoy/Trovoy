@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T07:50:18.798Z",
+  "updatedAt": "2026-11-29T07:28:40.677Z",
   "source": "Public GitHub REST and GraphQL APIs",
   "projects": [
     {
@@ -54,7 +54,7 @@
   },
   "year": {
     "contributions": 482,
-    "active": 41,
+    "active": 40,
     "longest": 20,
     "stars": 43
   }
