@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:28:40.677Z",
+  "updatedAt": "2026-11-30T08:24:35.869Z",
   "source": "Public GitHub REST and GraphQL APIs",
   "projects": [
     {
@@ -50,10 +50,10 @@
     "sha": "14eb17e054b8b6914d58f15c615e8b9a52b7f8aa",
     "date": "2026-11-27T11:33:39Z",
     "message": "Firmware 1.2.0: 13 new effects, startup light",
-    "week": 2
+    "week": 1
   },
   "year": {
-    "contributions": 482,
+    "contributions": 481,
     "active": 40,
     "longest": 20,
     "stars": 43
