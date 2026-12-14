@@ -12,43 +12,53 @@
   <a href="https://lisalove.me"><code>BLOG</code></a>
 </p>
 
-<a href="https://github.com/Trovoy/yuguang-updates">
+<a href="https://github.com/Trovoy/NeatLive">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/now-mobile-dark-transparent.svg">
   <source media="(max-width: 600px)" srcset="./assets/now-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/now-light-transparent.svg">
-  <img alt="正在做：yuguang-updates——Firmware 1.2.0: 13 new effects, startup light（2026-11-27）。" src="./assets/now-light-transparent.svg" width="100%">
+  <img alt="正在做：NeatLive——Search: &quot;直播间 / 主播&quot; tabs, offline streamers can be found（2026-12-14）。" src="./assets/now-light-transparent.svg" width="100%">
 </picture>
 </a>
 
-<a href="https://github.com/Trovoy/Weibo_Checkin">
+<a href="https://github.com/Trovoy/NeatLive">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/weibo-mobile-dark-transparent.svg">
-  <source media="(max-width: 600px)" srcset="./assets/weibo-mobile-light-transparent.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/weibo-dark-transparent.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/weibo-light-transparent.svg">
-  <img alt="微博与 NodeSeek 自托管签到工作台。点击查看项目。" src="./assets/weibo-light-transparent.svg" width="100%">
-</picture>
-</a>
-
-<a href="https://github.com/Trovoy/f1-radio-translator">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/f1-mobile-dark-transparent.svg">
-  <source media="(max-width: 600px)" srcset="./assets/f1-mobile-light-transparent.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-dark-transparent.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/f1-light-transparent.svg">
-  <img alt="F1 Radio Translator：F1 车队无线电实时中文字幕，叠在比赛画面上。点击查看项目。" src="./assets/f1-light-transparent.svg" width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-neatlive-mobile-dark-transparent.svg">
+  <source media="(max-width: 600px)" srcset="./assets/card-neatlive-mobile-light-transparent.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-neatlive-dark-transparent.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/card-neatlive-light-transparent.svg">
+  <img alt="NeatLive: 在一个窗口里看虎牙、斗鱼、B 站、抖音、快手的直播和弹幕。 点击查看项目。" src="./assets/card-neatlive-light-transparent.svg" width="100%">
 </picture>
 </a>
 
 <a href="https://github.com/Trovoy/afterglow">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/afterglow-mobile-dark-transparent.svg">
-  <source media="(max-width: 600px)" srcset="./assets/afterglow-mobile-light-transparent.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/afterglow-dark-transparent.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/afterglow-light-transparent.svg">
-  <img alt="Afterglow 余场：让演唱会带回来的荧光手环在家重新亮起来。点击查看项目。" src="./assets/afterglow-light-transparent.svg" width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-afterglow-mobile-dark-transparent.svg">
+  <source media="(max-width: 600px)" srcset="./assets/card-afterglow-mobile-light-transparent.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-afterglow-dark-transparent.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/card-afterglow-light-transparent.svg">
+  <img alt="Afterglow: 让演唱会带回来的荧光手环，在家重新亮起来。 点击查看项目。" src="./assets/card-afterglow-light-transparent.svg" width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/Trovoy/f1-radio-translator">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-f1-radio-translator-mobile-dark-transparent.svg">
+  <source media="(max-width: 600px)" srcset="./assets/card-f1-radio-translator-mobile-light-transparent.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-f1-radio-translator-dark-transparent.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/card-f1-radio-translator-light-transparent.svg">
+  <img alt="F1 Radio Translator: F1 车队无线电实时中文字幕，叠在比赛画面上。 点击查看项目。" src="./assets/card-f1-radio-translator-light-transparent.svg" width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/Trovoy/Weibo_Checkin">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-weibo-checkin-mobile-dark-transparent.svg">
+  <source media="(max-width: 600px)" srcset="./assets/card-weibo-checkin-mobile-light-transparent.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-weibo-checkin-dark-transparent.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/card-weibo-checkin-light-transparent.svg">
+  <img alt="Check-in Workbench: 微博与 NodeSeek，多平台定时签到。 点击查看项目。" src="./assets/card-weibo-checkin-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -58,7 +68,7 @@
   <source media="(max-width: 600px)" srcset="./assets/activity-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light-transparent.svg">
-  <img alt="近期公开提交：afterglow · 0.4.5：扫描只列 USB 串口，不再把蓝牙等虚拟串口误报成「读不到板子」 · 2026-11-24; afterglow · 0.4.4：修复电脑认到板子、新手引导却显示「没有检测到控制器」的问题 · 2026-11-24; Weibo_Checkin · Treat NodeSeek bot checks as unconfirmed and reuse today&apos;s check-in · 2026-11-22" src="./assets/activity-light-transparent.svg" width="100%">
+  <img alt="近期公开提交：NeatLive · Search: &quot;直播间 / 主播&quot; tabs, offline streamers can be found · 2026-12-14; NeatLive · Image limits, Huya duplicate qualities, VC++ runtime note · 2026-12-14; NeatLive · Demo mode for screenshots; README pictures without real people · 2026-12-14" src="./assets/activity-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -73,7 +83,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="近 12 个月：539 次贡献，47 天有提交，最长连续 20 天，共获得 43 颗星。" src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="近 12 个月：545 次贡献，48 天有提交，最长连续 20 天，共获得 43 颗星。" src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>小工具，慢慢做。</sub></p>

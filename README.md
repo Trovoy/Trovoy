@@ -12,43 +12,53 @@
   <a href="https://lisalove.me"><code>BLOG</code></a>
 </p>
 
-<a href="https://github.com/Trovoy/yuguang-updates">
+<a href="https://github.com/Trovoy/NeatLive">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/now-mobile-dark-transparent.svg">
   <source media="(max-width: 600px)" srcset="./assets/now-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/now-light-transparent.svg">
-  <img alt="Now building: yuguang-updates — Firmware 1.2.0: 13 new effects, startup light (2026-11-27, quiet week)." src="./assets/now-light-transparent.svg" width="100%">
+  <img alt="Now building: NeatLive — Search: &quot;直播间 / 主播&quot; tabs, offline streamers can be found (2026-12-14, 5 commits this week)." src="./assets/now-light-transparent.svg" width="100%">
 </picture>
 </a>
 
-<a href="https://github.com/Trovoy/Weibo_Checkin">
+<a href="https://github.com/Trovoy/NeatLive">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/weibo-en-mobile-dark-transparent.svg">
-  <source media="(max-width: 600px)" srcset="./assets/weibo-en-mobile-light-transparent.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/weibo-en-dark-transparent.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/weibo-en-light-transparent.svg">
-  <img alt="Self-hosted Weibo and NodeSeek check-ins on Cloudflare Workers. Open the repository." src="./assets/weibo-en-light-transparent.svg" width="100%">
-</picture>
-</a>
-
-<a href="https://github.com/Trovoy/f1-radio-translator">
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/f1-en-mobile-dark-transparent.svg">
-  <source media="(max-width: 600px)" srcset="./assets/f1-en-mobile-light-transparent.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/f1-en-dark-transparent.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/f1-en-light-transparent.svg">
-  <img alt="F1 Radio Translator: live Chinese subtitles for F1 team radio, laid over the race. Open the repository." src="./assets/f1-en-light-transparent.svg" width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-neatlive-en-mobile-dark-transparent.svg">
+  <source media="(max-width: 600px)" srcset="./assets/card-neatlive-en-mobile-light-transparent.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-neatlive-en-dark-transparent.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/card-neatlive-en-light-transparent.svg">
+  <img alt="NeatLive: Five live-streaming platforms and their chat, in one window. Open the repository." src="./assets/card-neatlive-en-light-transparent.svg" width="100%">
 </picture>
 </a>
 
 <a href="https://github.com/Trovoy/afterglow">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/afterglow-en-mobile-dark-transparent.svg">
-  <source media="(max-width: 600px)" srcset="./assets/afterglow-en-mobile-light-transparent.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/afterglow-en-dark-transparent.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/afterglow-en-light-transparent.svg">
-  <img alt="Afterglow: bring concert LED wristbands back to life at home with an ESP32 and a CC1101. Open the repository." src="./assets/afterglow-en-light-transparent.svg" width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-afterglow-en-mobile-dark-transparent.svg">
+  <source media="(max-width: 600px)" srcset="./assets/card-afterglow-en-mobile-light-transparent.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-afterglow-en-dark-transparent.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/card-afterglow-en-light-transparent.svg">
+  <img alt="Afterglow: Concert LED wristbands, glowing again at home. Open the repository." src="./assets/card-afterglow-en-light-transparent.svg" width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/Trovoy/f1-radio-translator">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-f1-radio-translator-en-mobile-dark-transparent.svg">
+  <source media="(max-width: 600px)" srcset="./assets/card-f1-radio-translator-en-mobile-light-transparent.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-f1-radio-translator-en-dark-transparent.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/card-f1-radio-translator-en-light-transparent.svg">
+  <img alt="F1 Radio Translator: Live Chinese subtitles for F1 team radio. Open the repository." src="./assets/card-f1-radio-translator-en-light-transparent.svg" width="100%">
+</picture>
+</a>
+
+<a href="https://github.com/Trovoy/Weibo_Checkin">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-weibo-checkin-en-mobile-dark-transparent.svg">
+  <source media="(max-width: 600px)" srcset="./assets/card-weibo-checkin-en-mobile-light-transparent.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-weibo-checkin-en-dark-transparent.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/card-weibo-checkin-en-light-transparent.svg">
+  <img alt="Check-in Workbench: One dashboard for Weibo and NodeSeek. Open the repository." src="./assets/card-weibo-checkin-en-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -58,7 +68,7 @@
   <source media="(max-width: 600px)" srcset="./assets/activity-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light-transparent.svg">
-  <img alt="Recent public commits: afterglow · 0.4.5：扫描只列 USB 串口，不再把蓝牙等虚拟串口误报成「读不到板子」 · 2026-11-24; afterglow · 0.4.4：修复电脑认到板子、新手引导却显示「没有检测到控制器」的问题 · 2026-11-24; Weibo_Checkin · Treat NodeSeek bot checks as unconfirmed and reuse today&apos;s check-in · 2026-11-22" src="./assets/activity-light-transparent.svg" width="100%">
+  <img alt="Recent public commits: NeatLive · Search: &quot;直播间 / 主播&quot; tabs, offline streamers can be found · 2026-12-14; NeatLive · Image limits, Huya duplicate qualities, VC++ runtime note · 2026-12-14; NeatLive · Demo mode for screenshots; README pictures without real people · 2026-12-14" src="./assets/activity-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -73,7 +83,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="Last 12 months: 539 contributions, 47 active days, longest streak 20 days, 43 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="Last 12 months: 545 contributions, 48 active days, longest streak 20 days, 43 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>Building small tools.</sub></p>
