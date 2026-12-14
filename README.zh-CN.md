@@ -18,7 +18,7 @@
   <source media="(max-width: 600px)" srcset="./assets/now-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/now-light-transparent.svg">
-  <img alt="正在做：NeatLive——Search: &quot;直播间 / 主播&quot; tabs, offline streamers can be found（2026-12-14）。" src="./assets/now-light-transparent.svg" width="100%">
+  <img alt="正在做：NeatLive——NeatLive 0.1.1（2026-12-14）。" src="./assets/now-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -68,7 +68,7 @@
   <source media="(max-width: 600px)" srcset="./assets/activity-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light-transparent.svg">
-  <img alt="近期公开提交：NeatLive · Search: &quot;直播间 / 主播&quot; tabs, offline streamers can be found · 2026-12-14; NeatLive · Image limits, Huya duplicate qualities, VC++ runtime note · 2026-12-14; NeatLive · Demo mode for screenshots; README pictures without real people · 2026-12-14" src="./assets/activity-light-transparent.svg" width="100%">
+  <img alt="近期公开提交：NeatLive · NeatLive 0.1.1 · 2026-12-14; NeatLive · Smaller exe, no idle redraws in rooms, honest Bilibili quality · 2026-12-14; NeatLive · Search: &quot;直播间 / 主播&quot; tabs, offline streamers can be found · 2026-12-14" src="./assets/activity-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -83,7 +83,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="近 12 个月：546 次贡献，48 天有提交，最长连续 20 天，共获得 43 颗星。" src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="近 12 个月：548 次贡献，48 天有提交，最长连续 20 天，共获得 44 颗星。" src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>小工具，慢慢做。</sub></p>
