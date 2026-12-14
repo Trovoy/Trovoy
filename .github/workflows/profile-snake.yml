@@ -8,7 +8,8 @@ on:
     branches: [main]
     paths:
       - .github/workflows/profile-snake.yml
-      - .github/profile/render.mjs
+      - .github/profile/*.mjs
+      - .github/profile/*.json
       - .github/profile/templates/**
 
 concurrency:
@@ -32,6 +33,9 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/raw-snake.svg?color_snake=#a2523e&color_dots=#e9e2d4,#edc7b3,#dba080,#b97558,#8b523d
+
+      - name: Install renderer dependencies
+        run: npm ci --prefix .github/profile --no-audit --no-fund
 
       - name: Render public project cards and development log
         run: node .github/profile/render.mjs

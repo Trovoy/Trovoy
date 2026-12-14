@@ -1,0 +1,27 @@
+{
+  "_about": "Optional hand-written copy for pinned repositories. Cards follow your GitHub pins; a pinned repository without an entry here uses its name, its description (English before ' / ', Chinese after) and its topics or main language.",
+  "Weibo_Checkin": {
+    "title": "Check-in Workbench",
+    "en": "One dashboard for Weibo and NodeSeek.",
+    "zh": "微博与 NodeSeek，多平台定时签到。",
+    "stack": "TypeScript / Cloudflare Workers / Durable Objects"
+  },
+  "f1-radio-translator": {
+    "title": "F1 Radio Translator",
+    "en": "Live Chinese subtitles for F1 team radio.",
+    "zh": "F1 车队无线电实时中文字幕，叠在比赛画面上。",
+    "stack": "Tauri / Rust / Windows OCR / llama.cpp"
+  },
+  "afterglow": {
+    "title": "Afterglow",
+    "en": "Concert LED wristbands, glowing again at home.",
+    "zh": "让演唱会带回来的荧光手环，在家重新亮起来。",
+    "stack": "ESP32 / CC1101 / 433 MHz / Windows"
+  },
+  "NeatLive": {
+    "title": "NeatLive",
+    "en": "Five live-streaming platforms and their chat, in one window.",
+    "zh": "在一个窗口里看虎牙、斗鱼、B 站、抖音、快手的直播和弹幕。",
+    "stack": "Rust / Slint / libmpv / Windows"
+  }
+}
