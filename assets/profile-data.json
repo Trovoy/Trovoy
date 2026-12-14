@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T02:53:18.354Z",
+  "updatedAt": "2026-12-14T14:06:54.043Z",
   "source": "Public GitHub REST and GraphQL APIs",
   "projects": [
     {
       "name": "NeatLive",
       "url": "https://github.com/Trovoy/NeatLive",
-      "stars": 0,
+      "stars": 1,
       "language": "JavaScript"
     },
     {
@@ -30,38 +30,38 @@
   "commits": [
     {
       "repo": "NeatLive",
+      "sha": "74c2b3dd1f8f503ac973e5a89c6a2b7c6ae19f11",
+      "url": "https://github.com/Trovoy/NeatLive/commit/74c2b3dd1f8f503ac973e5a89c6a2b7c6ae19f11",
+      "date": "2026-12-14T04:49:24Z",
+      "message": "NeatLive 0.1.1"
+    },
+    {
+      "repo": "NeatLive",
+      "sha": "f071bb2dadf1d9b1706dd5f9291b43c11d6c388c",
+      "url": "https://github.com/Trovoy/NeatLive/commit/f071bb2dadf1d9b1706dd5f9291b43c11d6c388c",
+      "date": "2026-12-14T04:47:36Z",
+      "message": "Smaller exe, no idle redraws in rooms, honest Bilibili quality"
+    },
+    {
+      "repo": "NeatLive",
       "sha": "63a7f30d924de47d674216bffeb0ee97431b8b97",
       "url": "https://github.com/Trovoy/NeatLive/commit/63a7f30d924de47d674216bffeb0ee97431b8b97",
       "date": "2026-12-14T01:49:29Z",
       "message": "Search: \"直播间 / 主播\" tabs, offline streamers can be found"
-    },
-    {
-      "repo": "NeatLive",
-      "sha": "8e07b68a66855742a81de0eb9abbf0b7bec5de1d",
-      "url": "https://github.com/Trovoy/NeatLive/commit/8e07b68a66855742a81de0eb9abbf0b7bec5de1d",
-      "date": "2026-12-14T01:37:29Z",
-      "message": "Image limits, Huya duplicate qualities, VC++ runtime note"
-    },
-    {
-      "repo": "NeatLive",
-      "sha": "4b63864ebee4eff25af5bd303199c68a9638c70d",
-      "url": "https://github.com/Trovoy/NeatLive/commit/4b63864ebee4eff25af5bd303199c68a9638c70d",
-      "date": "2026-12-14T01:18:39Z",
-      "message": "Demo mode for screenshots; README pictures without real people"
     }
   ],
   "now": {
     "repo": "NeatLive",
     "url": "https://github.com/Trovoy/NeatLive",
-    "sha": "63a7f30d924de47d674216bffeb0ee97431b8b97",
-    "date": "2026-12-14T01:49:29Z",
-    "message": "Search: \"直播间 / 主播\" tabs, offline streamers can be found",
-    "week": 5
+    "sha": "74c2b3dd1f8f503ac973e5a89c6a2b7c6ae19f11",
+    "date": "2026-12-14T04:49:24Z",
+    "message": "NeatLive 0.1.1",
+    "week": 7
   },
   "year": {
-    "contributions": 546,
+    "contributions": 548,
     "active": 48,
     "longest": 20,
-    "stars": 43
+    "stars": 44
   }
 }
