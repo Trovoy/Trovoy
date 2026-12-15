@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-14T14:06:54.043Z",
+  "updatedAt": "2026-12-15T19:32:37.347Z",
   "source": "Public GitHub REST and GraphQL APIs",
   "projects": [
     {
       "name": "NeatLive",
       "url": "https://github.com/Trovoy/NeatLive",
       "stars": 1,
-      "language": "JavaScript"
+      "language": "Rust"
     },
     {
       "name": "afterglow",
@@ -30,37 +30,37 @@
   "commits": [
     {
       "repo": "NeatLive",
-      "sha": "74c2b3dd1f8f503ac973e5a89c6a2b7c6ae19f11",
-      "url": "https://github.com/Trovoy/NeatLive/commit/74c2b3dd1f8f503ac973e5a89c6a2b7c6ae19f11",
-      "date": "2026-12-14T04:49:24Z",
-      "message": "NeatLive 0.1.1"
+      "sha": "400a38e261c0e135cc211bc9a8aca6c0004899f3",
+      "url": "https://github.com/Trovoy/NeatLive/commit/400a38e261c0e135cc211bc9a8aca6c0004899f3",
+      "date": "2026-12-15T13:06:54Z",
+      "message": "NeatLive 0.1.3"
     },
     {
       "repo": "NeatLive",
-      "sha": "f071bb2dadf1d9b1706dd5f9291b43c11d6c388c",
-      "url": "https://github.com/Trovoy/NeatLive/commit/f071bb2dadf1d9b1706dd5f9291b43c11d6c388c",
-      "date": "2026-12-14T04:47:36Z",
-      "message": "Smaller exe, no idle redraws in rooms, honest Bilibili quality"
+      "sha": "4a17dfb18630b683a936eb3cd37db95f795e957b",
+      "url": "https://github.com/Trovoy/NeatLive/commit/4a17dfb18630b683a936eb3cd37db95f795e957b",
+      "date": "2026-12-15T12:30:47Z",
+      "message": "Android: leaving a room by any way home starts the small window"
     },
     {
       "repo": "NeatLive",
-      "sha": "63a7f30d924de47d674216bffeb0ee97431b8b97",
-      "url": "https://github.com/Trovoy/NeatLive/commit/63a7f30d924de47d674216bffeb0ee97431b8b97",
-      "date": "2026-12-14T01:49:29Z",
-      "message": "Search: \"直播间 / 主播\" tabs, offline streamers can be found"
+      "sha": "d5ddfe614747ea3088a9e6321fbbe3093209c5de",
+      "url": "https://github.com/Trovoy/NeatLive/commit/d5ddfe614747ea3088a9e6321fbbe3093209c5de",
+      "date": "2026-12-15T12:21:28Z",
+      "message": "Android: the app stays in recent apps while the video is in the small window"
     }
   ],
   "now": {
     "repo": "NeatLive",
     "url": "https://github.com/Trovoy/NeatLive",
-    "sha": "74c2b3dd1f8f503ac973e5a89c6a2b7c6ae19f11",
-    "date": "2026-12-14T04:49:24Z",
-    "message": "NeatLive 0.1.1",
-    "week": 7
+    "sha": "400a38e261c0e135cc211bc9a8aca6c0004899f3",
+    "date": "2026-12-15T13:06:54Z",
+    "message": "NeatLive 0.1.3",
+    "week": 54
   },
   "year": {
-    "contributions": 548,
-    "active": 48,
+    "contributions": 620,
+    "active": 49,
     "longest": 20,
     "stars": 44
   }

@@ -18,7 +18,7 @@
   <source media="(max-width: 600px)" srcset="./assets/now-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/now-light-transparent.svg">
-  <img alt="Now building: NeatLive — NeatLive 0.1.1 (2026-12-14, 7 commits this week)." src="./assets/now-light-transparent.svg" width="100%">
+  <img alt="Now building: NeatLive — NeatLive 0.1.3 (2026-12-15, 54 commits this week)." src="./assets/now-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -68,7 +68,7 @@
   <source media="(max-width: 600px)" srcset="./assets/activity-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light-transparent.svg">
-  <img alt="Recent public commits: NeatLive · NeatLive 0.1.1 · 2026-12-14; NeatLive · Smaller exe, no idle redraws in rooms, honest Bilibili quality · 2026-12-14; NeatLive · Search: &quot;直播间 / 主播&quot; tabs, offline streamers can be found · 2026-12-14" src="./assets/activity-light-transparent.svg" width="100%">
+  <img alt="Recent public commits: NeatLive · NeatLive 0.1.3 · 2026-12-15; NeatLive · Android: leaving a room by any way home starts the small window · 2026-12-15; NeatLive · Android: the app stays in recent apps while the video is in the small window · 2026-12-15" src="./assets/activity-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -83,7 +83,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="Last 12 months: 548 contributions, 48 active days, longest streak 20 days, 44 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="Last 12 months: 620 contributions, 49 active days, longest streak 20 days, 44 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>Building small tools.</sub></p>
