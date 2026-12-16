@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:32:37.347Z",
+  "updatedAt": "2026-12-16T11:44:58.884Z",
   "source": "Public GitHub REST and GraphQL APIs",
   "projects": [
     {
@@ -51,16 +51,16 @@
     }
   ],
   "now": {
-    "repo": "NeatLive",
-    "url": "https://github.com/Trovoy/NeatLive",
-    "sha": "400a38e261c0e135cc211bc9a8aca6c0004899f3",
-    "date": "2026-12-15T13:06:54Z",
-    "message": "NeatLive 0.1.3",
-    "week": 54
+    "repo": "Trowoy-Rules",
+    "url": "https://github.com/Trovoy/Trowoy-Rules",
+    "sha": "b7fb732d222d2fcfc5834fc19ffcb3384b6d4950",
+    "date": "2026-12-16T10:29:44Z",
+    "message": "Reorganize README into Chinese and English versions",
+    "week": 5
   },
   "year": {
-    "contributions": 620,
-    "active": 49,
+    "contributions": 625,
+    "active": 50,
     "longest": 20,
     "stars": 44
   }
