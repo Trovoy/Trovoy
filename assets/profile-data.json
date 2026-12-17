@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T11:44:58.884Z",
+  "updatedAt": "2026-12-17T05:53:41.145Z",
   "source": "Public GitHub REST and GraphQL APIs",
   "projects": [
     {
       "name": "NeatLive",
       "url": "https://github.com/Trovoy/NeatLive",
-      "stars": 1,
+      "stars": 2,
       "language": "Rust"
     },
     {
@@ -53,15 +53,15 @@
   "now": {
     "repo": "Trowoy-Rules",
     "url": "https://github.com/Trovoy/Trowoy-Rules",
-    "sha": "b7fb732d222d2fcfc5834fc19ffcb3384b6d4950",
-    "date": "2026-12-16T10:29:44Z",
-    "message": "Reorganize README into Chinese and English versions",
-    "week": 5
+    "sha": "3be63476d89a58b470738de1a240e974faa8625e",
+    "date": "2026-12-17T02:11:07Z",
+    "message": "Stop Huya HttpDNS retry storm, document Huya splash limits",
+    "week": 11
   },
   "year": {
-    "contributions": 625,
-    "active": 50,
+    "contributions": 639,
+    "active": 51,
     "longest": 20,
-    "stars": 44
+    "stars": 45
   }
 }
