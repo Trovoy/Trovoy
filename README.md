@@ -18,7 +18,7 @@
   <source media="(max-width: 600px)" srcset="./assets/now-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/now-light-transparent.svg">
-  <img alt="Now building: Trowoy-Rules — Reorganize README into Chinese and English versions (2026-12-16, 5 commits this week)." src="./assets/now-light-transparent.svg" width="100%">
+  <img alt="Now building: Trowoy-Rules — Stop Huya HttpDNS retry storm, document Huya splash limits (2026-12-17, 11 commits this week)." src="./assets/now-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -83,7 +83,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="Last 12 months: 625 contributions, 50 active days, longest streak 20 days, 44 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="Last 12 months: 639 contributions, 51 active days, longest streak 20 days, 45 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>Building small tools.</sub></p>

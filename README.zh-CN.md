@@ -18,7 +18,7 @@
   <source media="(max-width: 600px)" srcset="./assets/now-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/now-light-transparent.svg">
-  <img alt="正在做：Trowoy-Rules——Reorganize README into Chinese and English versions（2026-12-16）。" src="./assets/now-light-transparent.svg" width="100%">
+  <img alt="正在做：Trowoy-Rules——Stop Huya HttpDNS retry storm, document Huya splash limits（2026-12-17）。" src="./assets/now-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -83,7 +83,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="近 12 个月：625 次贡献，50 天有提交，最长连续 20 天，共获得 44 颗星。" src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="近 12 个月：639 次贡献，51 天有提交，最长连续 20 天，共获得 45 颗星。" src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>小工具，慢慢做。</sub></p>
