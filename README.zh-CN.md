@@ -12,13 +12,13 @@
   <a href="https://lisalove.me"><code>BLOG</code></a>
 </p>
 
-<a href="https://github.com/Trovoy/Trowoy-Rules">
+<a href="https://github.com/Trovoy/NeatLive">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/now-mobile-dark-transparent.svg">
   <source media="(max-width: 600px)" srcset="./assets/now-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/now-light-transparent.svg">
-  <img alt="正在做：Trowoy-Rules——Stop Huya HttpDNS retry storm, document Huya splash limits（2026-12-17）。" src="./assets/now-light-transparent.svg" width="100%">
+  <img alt="正在做：NeatLive——NeatLive 0.1.4（2026-12-17）。" src="./assets/now-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -68,7 +68,7 @@
   <source media="(max-width: 600px)" srcset="./assets/activity-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light-transparent.svg">
-  <img alt="近期公开提交：NeatLive · NeatLive 0.1.3 · 2026-12-15; NeatLive · Android: leaving a room by any way home starts the small window · 2026-12-15; NeatLive · Android: the app stays in recent apps while the video is in the small window · 2026-12-15" src="./assets/activity-light-transparent.svg" width="100%">
+  <img alt="近期公开提交：NeatLive · NeatLive 0.1.4 · 2026-12-17; NeatLive · README: star history chart at the bottom · 2026-12-17; NeatLive · Android: double tap on the video goes fullscreen and back · 2026-12-15" src="./assets/activity-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -83,7 +83,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="近 12 个月：639 次贡献，51 天有提交，最长连续 20 天，共获得 45 颗星。" src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="近 12 个月：654 次贡献，51 天有提交，最长连续 20 天，共获得 45 颗星。" src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>小工具，慢慢做。</sub></p>

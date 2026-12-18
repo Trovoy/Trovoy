@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:53:41.145Z",
+  "updatedAt": "2026-12-18T05:24:23.627Z",
   "source": "Public GitHub REST and GraphQL APIs",
   "projects": [
     {
@@ -30,36 +30,36 @@
   "commits": [
     {
       "repo": "NeatLive",
-      "sha": "400a38e261c0e135cc211bc9a8aca6c0004899f3",
-      "url": "https://github.com/Trovoy/NeatLive/commit/400a38e261c0e135cc211bc9a8aca6c0004899f3",
-      "date": "2026-12-15T13:06:54Z",
-      "message": "NeatLive 0.1.3"
+      "sha": "3d0c67944bafc4c37d8b52f6fbb6502e06ff4603",
+      "url": "https://github.com/Trovoy/NeatLive/commit/3d0c67944bafc4c37d8b52f6fbb6502e06ff4603",
+      "date": "2026-12-17T15:03:13Z",
+      "message": "NeatLive 0.1.4"
     },
     {
       "repo": "NeatLive",
-      "sha": "4a17dfb18630b683a936eb3cd37db95f795e957b",
-      "url": "https://github.com/Trovoy/NeatLive/commit/4a17dfb18630b683a936eb3cd37db95f795e957b",
-      "date": "2026-12-15T12:30:47Z",
-      "message": "Android: leaving a room by any way home starts the small window"
+      "sha": "28fc60557f382040f5ea90c5b9b7658f906f6394",
+      "url": "https://github.com/Trovoy/NeatLive/commit/28fc60557f382040f5ea90c5b9b7658f906f6394",
+      "date": "2026-12-17T15:01:57Z",
+      "message": "README: star history chart at the bottom"
     },
     {
       "repo": "NeatLive",
-      "sha": "d5ddfe614747ea3088a9e6321fbbe3093209c5de",
-      "url": "https://github.com/Trovoy/NeatLive/commit/d5ddfe614747ea3088a9e6321fbbe3093209c5de",
-      "date": "2026-12-15T12:21:28Z",
-      "message": "Android: the app stays in recent apps while the video is in the small window"
+      "sha": "8fcfb895b26359ae4e569ccb88e8ff0c36649503",
+      "url": "https://github.com/Trovoy/NeatLive/commit/8fcfb895b26359ae4e569ccb88e8ff0c36649503",
+      "date": "2026-12-15T15:01:49Z",
+      "message": "Android: double tap on the video goes fullscreen and back"
     }
   ],
   "now": {
-    "repo": "Trowoy-Rules",
-    "url": "https://github.com/Trovoy/Trowoy-Rules",
-    "sha": "3be63476d89a58b470738de1a240e974faa8625e",
-    "date": "2026-12-17T02:11:07Z",
-    "message": "Stop Huya HttpDNS retry storm, document Huya splash limits",
-    "week": 11
+    "repo": "NeatLive",
+    "url": "https://github.com/Trovoy/NeatLive",
+    "sha": "3d0c67944bafc4c37d8b52f6fbb6502e06ff4603",
+    "date": "2026-12-17T15:03:13Z",
+    "message": "NeatLive 0.1.4",
+    "week": 60
   },
   "year": {
-    "contributions": 639,
+    "contributions": 654,
     "active": 51,
     "longest": 20,
     "stars": 45
