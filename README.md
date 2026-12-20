@@ -83,7 +83,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="Last 12 months: 654 contributions, 51 active days, longest streak 20 days, 45 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="Last 12 months: 655 contributions, 52 active days, longest streak 20 days, 45 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>Building small tools.</sub></p>
