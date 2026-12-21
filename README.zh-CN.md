@@ -2,9 +2,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-rot-zh-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-rot-zh-light.svg">
-    <img alt="Troy — 做一些小东西。" src="./assets/hero-rot-zh-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-flap-zh-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-flap-zh-light.svg">
+    <img alt="Troy — 做一些小东西。" src="./assets/hero-flap-zh-light.svg" width="100%">
   </picture>
 </p>
 
@@ -20,9 +20,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-v2-zh-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-v2-zh-light.svg">
-    <img alt="GitHub 概览与 24 小时写代码节律" src="./assets/stats-v2-zh-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-v3-zh-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-v3-zh-light.svg">
+    <img alt="GitHub 概览与 24 小时写代码节律" src="./assets/stats-v3-zh-light.svg" width="100%">
   </picture>
 </p>
 

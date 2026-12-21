@@ -2,9 +2,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-rot-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-rot-light.svg">
-    <img alt="Troy — I make small things." src="./assets/hero-rot-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-flap-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-flap-light.svg">
+    <img alt="Troy — I make small things." src="./assets/hero-flap-light.svg" width="100%">
   </picture>
 </p>
 
@@ -20,9 +20,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-v2-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-v2-light.svg">
-    <img alt="GitHub summary and 24-hour coding rhythm" src="./assets/stats-v2-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-v3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-v3-light.svg">
+    <img alt="GitHub summary and 24-hour coding rhythm" src="./assets/stats-v3-light.svg" width="100%">
   </picture>
 </p>
 

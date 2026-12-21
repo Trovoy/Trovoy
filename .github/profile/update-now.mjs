@@ -126,8 +126,7 @@ function renderStatsSvg(theme, lang, metrics, hours, rhythm) {
       const fill = count === 0 ? barEmpty : ratio >= 0.55 ? accent : mid;
       const opacity =
         count === 0 ? 0.6 : ratio >= 0.55 ? (0.65 + ratio * 0.35).toFixed(2) : (0.4 + ratio * 0.4).toFixed(2);
-      const delay = (h * 0.014).toFixed(3);
-      return `<rect class="bar" x="${x}" y="${-height}" width="8" height="${height}" rx="2" fill="${fill}" style="--o:${opacity};animation-delay:${delay}s"/>`;
+      return `<rect x="${x}" y="${-height}" width="8" height="${height}" rx="2" fill="${fill}" opacity="${opacity}"/>`;
     })
     .join('\n      ');
 
@@ -136,18 +135,13 @@ function renderStatsSvg(theme, lang, metrics, hours, rhythm) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="128" viewBox="0 0 760 128" role="img" aria-label="${zh ? 'GitHub 概览与 24 小时写代码节律' : 'Troy GitHub summary and 24-hour coding rhythm'}">
   <style>
-    @keyframes rise {
-      from { transform: scaleY(0.12); opacity: 0; }
-      to { transform: scaleY(1); opacity: var(--o, 1); }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
     }
-    .bar {
-      transform-box: fill-box;
-      transform-origin: bottom center;
-      opacity: var(--o, 1);
-      animation: rise 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
-    }
+    .chart { animation: fadeIn 0.35s ease-out both; }
     @media (prefers-reduced-motion: reduce) {
-      .bar { animation: none; }
+      .chart { animation: none; }
     }
   </style>
   <g transform="translate(10, 4)" font-size="11.5">
@@ -156,7 +150,7 @@ function renderStatsSvg(theme, lang, metrics, hours, rhythm) {
   <g transform="translate(410, 4)">
     <text x="0" y="16" font-family="${labelFont}" font-size="11.5" fill="${muted}">${rhythmTitle}</text>
     <text x="336" y="16" text-anchor="end" font-family="${labelFont}" font-size="11.5" fill="${fg}" font-weight="600">${rhythmBadge}</text>
-    <g transform="translate(0, 92)">
+    <g class="chart" transform="translate(0, 92)">
       ${barsMarkup}
     </g>
     <g font-family="${monoFont}" font-size="10" fill="${subtle}">
@@ -272,10 +266,10 @@ async function updateBlock(fileName, content) {
 const { activity, metrics, hours, rhythm } = await collect();
 
 await fs.mkdir(path.join(root, 'assets'), { recursive: true });
-await fs.writeFile(path.join(root, 'assets/stats-v2-light.svg'), renderStatsSvg('light', 'en', metrics, hours, rhythm), 'utf8');
-await fs.writeFile(path.join(root, 'assets/stats-v2-dark.svg'), renderStatsSvg('dark', 'en', metrics, hours, rhythm), 'utf8');
-await fs.writeFile(path.join(root, 'assets/stats-v2-zh-light.svg'), renderStatsSvg('light', 'zh', metrics, hours, rhythm), 'utf8');
-await fs.writeFile(path.join(root, 'assets/stats-v2-zh-dark.svg'), renderStatsSvg('dark', 'zh', metrics, hours, rhythm), 'utf8');
+await fs.writeFile(path.join(root, 'assets/stats-v3-light.svg'), renderStatsSvg('light', 'en', metrics, hours, rhythm), 'utf8');
+await fs.writeFile(path.join(root, 'assets/stats-v3-dark.svg'), renderStatsSvg('dark', 'en', metrics, hours, rhythm), 'utf8');
+await fs.writeFile(path.join(root, 'assets/stats-v3-zh-light.svg'), renderStatsSvg('light', 'zh', metrics, hours, rhythm), 'utf8');
+await fs.writeFile(path.join(root, 'assets/stats-v3-zh-dark.svg'), renderStatsSvg('dark', 'zh', metrics, hours, rhythm), 'utf8');
 
 const lines = activity
   .map((it) => `- [**${it.repo}**](${it.url}) — *${it.message}* · [\`${it.date}\`](${it.commitUrl})`)
