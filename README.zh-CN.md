@@ -18,7 +18,7 @@
   </a>
 </p>
 
-<p align="center"><sub>PGP <code>54BA C28A C090 23D2 A8E6 &nbsp;CB66 AA56 F558 7C8C 46CB</code> · <a href="https://github.com/Trovoy.gpg">公钥</a></sub></p>
+<p align="center"><sub>PGP <code>54BA C28A C090 23D2 A8E6 &nbsp;CB66 AA56 F558 7C8C 46CB</code> · <a href="https://keyoxide.org/54BAC28AC09023D2A8E6CB66AA56F5587C8C46CB">Keyoxide</a></sub></p>
 
 <p align="center">
   <picture>
