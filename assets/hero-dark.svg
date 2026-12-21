@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="106" viewBox="0 0 760 106" role="img" aria-label="Troy — I make small things.">
   <style>
+    @keyframes cycle {
+      0%, 19%   { opacity: 1; transform: translateY(0); }
+      24%, 94%  { opacity: 0; transform: translateY(-6px); }
+      95%       { opacity: 0; transform: translateY(6px); }
+      100%      { opacity: 1; transform: translateY(0); }
+    }
     @keyframes pulseRing {
       0% { transform: scale(1); opacity: 0.45; }
       70% { transform: scale(2.5); opacity: 0; }
@@ -9,13 +15,19 @@
       0%, 48% { opacity: 0.8; }
       52%, 100% { opacity: 0.12; }
     }
-    .title {
+    .phrase {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 35px;
+      font-size: 34px;
       font-weight: 400;
       letter-spacing: -0.4px;
       fill: #f0f6fc;
+      opacity: 0;
+      animation: cycle 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
     }
+    .p1 { animation-delay: 0s; opacity: 1; }
+    .p2 { animation-delay: -9s; }
+    .p3 { animation-delay: -6s; }
+    .p4 { animation-delay: -3s; }
     .sub {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 12.5px;
@@ -34,11 +46,15 @@
       animation: caret 1.15s ease-in-out infinite;
     }
     @media (prefers-reduced-motion: reduce) {
-      .dot-ring, .caret { animation: none; }
-      .dot-ring { opacity: 0; }
+      .phrase, .dot-ring, .caret { animation: none; }
+      .p1 { opacity: 1; }
+      .p2, .p3, .p4, .dot-ring { opacity: 0; }
     }
   </style>
-  <text x="380" y="48" text-anchor="middle" class="title">I make small things.</text>
+  <text x="380" y="48" text-anchor="middle" class="phrase p1">I make small things.</text>
+  <text x="380" y="48" text-anchor="middle" class="phrase p2">Quiet tools for daily life.</text>
+  <text x="380" y="48" text-anchor="middle" class="phrase p3">Code, hardware, and curiosity.</text>
+  <text x="380" y="48" text-anchor="middle" class="phrase p4">Built slow, kept simple.</text>
   <g transform="translate(0, 82)">
     <circle cx="204" cy="-4" r="3.4" class="dot-ring"/>
     <circle cx="204" cy="-4" r="3.2" class="dot-core"/>

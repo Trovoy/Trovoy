@@ -2,27 +2,27 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-zh-light.svg?v=2">
-    <img alt="Troy — 做一些小东西。" src="./assets/hero-zh-light.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-zh-light.svg?v=3">
+    <img alt="Troy — 做一些小东西。" src="./assets/hero-zh-light.svg?v=3" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://lisalove.me">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-blog-zh-dark.svg?v=2">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-blog-zh-light.svg?v=2">
-      <img alt="博客 — lisalove.me" src="./assets/btn-blog-zh-light.svg?v=2" height="32">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-blog-zh-dark.svg?v=3">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-blog-zh-light.svg?v=3">
+      <img alt="博客 — lisalove.me" src="./assets/btn-blog-zh-light.svg?v=3" height="32">
     </picture>
   </a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-zh-dark.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-zh-light.svg?v=2">
-    <img alt="GitHub 概览与 24 小时写代码节律" src="./assets/stats-zh-light.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-zh-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-zh-light.svg?v=3">
+    <img alt="GitHub 概览与 24 小时写代码节律" src="./assets/stats-zh-light.svg?v=3" width="100%">
   </picture>
 </p>
 

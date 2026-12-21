@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="128" viewBox="0 0 760 128" role="img" aria-label="Troy GitHub summary and 24-hour coding rhythm">
   <style>
     @keyframes rise {
-      from { transform: scaleY(0); }
-      to { transform: scaleY(1); }
+      from { transform: scaleY(0.12); opacity: 0; }
+      to { transform: scaleY(1); opacity: var(--o, 1); }
     }
     .bar {
       transform-box: fill-box;
       transform-origin: bottom center;
-      animation: rise 0.75s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+      opacity: var(--o, 1);
+      animation: rise 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
     }
     @media (prefers-reduced-motion: reduce) {
       .bar { animation: none; }
@@ -16,7 +17,7 @@
   <g transform="translate(10, 4)" font-size="11.5">
       <text x="0" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#8b949e">public repos</text><text x="340" y="16" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#f0f6fc" font-weight="600">9</text><line x1="0" y1="24" x2="340" y2="24" stroke="#21262d"/>
       <text x="0" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#8b949e">stars earned</text><text x="340" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#f0f6fc" font-weight="600">47</text><line x1="0" y1="48" x2="340" y2="48" stroke="#21262d"/>
-      <text x="0" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#8b949e">commits (1y)</text><text x="340" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#f0f6fc" font-weight="600">691</text><line x1="0" y1="72" x2="340" y2="72" stroke="#21262d"/>
+      <text x="0" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#8b949e">commits (1y)</text><text x="340" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#f0f6fc" font-weight="600">692</text><line x1="0" y1="72" x2="340" y2="72" stroke="#21262d"/>
       <text x="0" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#8b949e">longest streak</text><text x="340" y="88" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#f0f6fc" font-weight="600">20 days</text><line x1="0" y1="96" x2="340" y2="96" stroke="#21262d"/>
       <text x="0" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#8b949e">last push</text><text x="340" y="112" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#f0f6fc" font-weight="600">2026-12-21</text>
   </g>
@@ -24,30 +25,30 @@
     <text x="0" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#8b949e">coding rhythm</text>
     <text x="336" y="16" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#f0f6fc" font-weight="600">evening · UTC+8</text>
     <g transform="translate(0, 92)">
-      <rect class="bar" x="2" y="-18" width="8" height="18" rx="2" fill="#6e7681" opacity="0.53" style="animation-delay:0.00s"/>
-      <rect class="bar" x="16" y="-5" width="8" height="5" rx="2" fill="#6e7681" opacity="0.44" style="animation-delay:0.03s"/>
-      <rect class="bar" x="30" y="-3" width="8" height="3" rx="2" fill="#21262d" opacity="0.6" style="animation-delay:0.05s"/>
-      <rect class="bar" x="44" y="-3" width="8" height="3" rx="2" fill="#21262d" opacity="0.6" style="animation-delay:0.08s"/>
-      <rect class="bar" x="58" y="-3" width="8" height="3" rx="2" fill="#21262d" opacity="0.6" style="animation-delay:0.10s"/>
-      <rect class="bar" x="72" y="-3" width="8" height="3" rx="2" fill="#21262d" opacity="0.6" style="animation-delay:0.13s"/>
-      <rect class="bar" x="86" y="-3" width="8" height="3" rx="2" fill="#21262d" opacity="0.6" style="animation-delay:0.15s"/>
-      <rect class="bar" x="100" y="-3" width="8" height="3" rx="2" fill="#21262d" opacity="0.6" style="animation-delay:0.18s"/>
-      <rect class="bar" x="114" y="-3" width="8" height="3" rx="2" fill="#21262d" opacity="0.6" style="animation-delay:0.20s"/>
-      <rect class="bar" x="128" y="-13" width="8" height="13" rx="2" fill="#6e7681" opacity="0.49" style="animation-delay:0.23s"/>
-      <rect class="bar" x="142" y="-5" width="8" height="5" rx="2" fill="#6e7681" opacity="0.42" style="animation-delay:0.25s"/>
-      <rect class="bar" x="156" y="-16" width="8" height="16" rx="2" fill="#6e7681" opacity="0.51" style="animation-delay:0.28s"/>
-      <rect class="bar" x="170" y="-58" width="8" height="58" rx="2" fill="#f0f6fc" opacity="1.00" style="animation-delay:0.30s"/>
-      <rect class="bar" x="184" y="-47" width="8" height="47" rx="2" fill="#f0f6fc" opacity="0.94" style="animation-delay:0.33s"/>
-      <rect class="bar" x="198" y="-42" width="8" height="42" rx="2" fill="#f0f6fc" opacity="0.90" style="animation-delay:0.35s"/>
-      <rect class="bar" x="212" y="-5" width="8" height="5" rx="2" fill="#6e7681" opacity="0.44" style="animation-delay:0.38s"/>
-      <rect class="bar" x="226" y="-8" width="8" height="8" rx="2" fill="#6e7681" opacity="0.45" style="animation-delay:0.40s"/>
-      <rect class="bar" x="240" y="-40" width="8" height="40" rx="2" fill="#f0f6fc" opacity="0.89" style="animation-delay:0.43s"/>
-      <rect class="bar" x="254" y="-58" width="8" height="58" rx="2" fill="#f0f6fc" opacity="1.00" style="animation-delay:0.45s"/>
-      <rect class="bar" x="268" y="-40" width="8" height="40" rx="2" fill="#f0f6fc" opacity="0.89" style="animation-delay:0.48s"/>
-      <rect class="bar" x="282" y="-32" width="8" height="32" rx="2" fill="#6e7681" opacity="0.62" style="animation-delay:0.50s"/>
-      <rect class="bar" x="296" y="-26" width="8" height="26" rx="2" fill="#6e7681" opacity="0.58" style="animation-delay:0.53s"/>
-      <rect class="bar" x="310" y="-32" width="8" height="32" rx="2" fill="#6e7681" opacity="0.62" style="animation-delay:0.55s"/>
-      <rect class="bar" x="324" y="-18" width="8" height="18" rx="2" fill="#6e7681" opacity="0.53" style="animation-delay:0.58s"/>
+      <rect class="bar" x="2" y="-18" width="8" height="18" rx="2" fill="#6e7681" style="--o:0.53;animation-delay:0.000s"/>
+      <rect class="bar" x="16" y="-5" width="8" height="5" rx="2" fill="#6e7681" style="--o:0.44;animation-delay:0.014s"/>
+      <rect class="bar" x="30" y="-3" width="8" height="3" rx="2" fill="#21262d" style="--o:0.6;animation-delay:0.028s"/>
+      <rect class="bar" x="44" y="-3" width="8" height="3" rx="2" fill="#21262d" style="--o:0.6;animation-delay:0.042s"/>
+      <rect class="bar" x="58" y="-3" width="8" height="3" rx="2" fill="#21262d" style="--o:0.6;animation-delay:0.056s"/>
+      <rect class="bar" x="72" y="-3" width="8" height="3" rx="2" fill="#21262d" style="--o:0.6;animation-delay:0.070s"/>
+      <rect class="bar" x="86" y="-3" width="8" height="3" rx="2" fill="#21262d" style="--o:0.6;animation-delay:0.084s"/>
+      <rect class="bar" x="100" y="-3" width="8" height="3" rx="2" fill="#21262d" style="--o:0.6;animation-delay:0.098s"/>
+      <rect class="bar" x="114" y="-3" width="8" height="3" rx="2" fill="#21262d" style="--o:0.6;animation-delay:0.112s"/>
+      <rect class="bar" x="128" y="-13" width="8" height="13" rx="2" fill="#6e7681" style="--o:0.49;animation-delay:0.126s"/>
+      <rect class="bar" x="142" y="-5" width="8" height="5" rx="2" fill="#6e7681" style="--o:0.42;animation-delay:0.140s"/>
+      <rect class="bar" x="156" y="-16" width="8" height="16" rx="2" fill="#6e7681" style="--o:0.51;animation-delay:0.154s"/>
+      <rect class="bar" x="170" y="-58" width="8" height="58" rx="2" fill="#f0f6fc" style="--o:1.00;animation-delay:0.168s"/>
+      <rect class="bar" x="184" y="-47" width="8" height="47" rx="2" fill="#f0f6fc" style="--o:0.94;animation-delay:0.182s"/>
+      <rect class="bar" x="198" y="-42" width="8" height="42" rx="2" fill="#f0f6fc" style="--o:0.90;animation-delay:0.196s"/>
+      <rect class="bar" x="212" y="-5" width="8" height="5" rx="2" fill="#6e7681" style="--o:0.44;animation-delay:0.210s"/>
+      <rect class="bar" x="226" y="-8" width="8" height="8" rx="2" fill="#6e7681" style="--o:0.45;animation-delay:0.224s"/>
+      <rect class="bar" x="240" y="-40" width="8" height="40" rx="2" fill="#f0f6fc" style="--o:0.89;animation-delay:0.238s"/>
+      <rect class="bar" x="254" y="-58" width="8" height="58" rx="2" fill="#f0f6fc" style="--o:1.00;animation-delay:0.252s"/>
+      <rect class="bar" x="268" y="-40" width="8" height="40" rx="2" fill="#f0f6fc" style="--o:0.89;animation-delay:0.266s"/>
+      <rect class="bar" x="282" y="-32" width="8" height="32" rx="2" fill="#6e7681" style="--o:0.62;animation-delay:0.280s"/>
+      <rect class="bar" x="296" y="-26" width="8" height="26" rx="2" fill="#6e7681" style="--o:0.58;animation-delay:0.294s"/>
+      <rect class="bar" x="310" y="-32" width="8" height="32" rx="2" fill="#6e7681" style="--o:0.62;animation-delay:0.308s"/>
+      <rect class="bar" x="324" y="-18" width="8" height="18" rx="2" fill="#6e7681" style="--o:0.53;animation-delay:0.322s"/>
     </g>
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#6e7681">
       <text x="2" y="112">00h</text>
