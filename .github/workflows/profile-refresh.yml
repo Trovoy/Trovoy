@@ -7,13 +7,11 @@ on:
   push:
     branches: [main]
     paths:
-      - .github/workflows/profile-snake.yml
-      - .github/profile/*.mjs
-      - .github/profile/*.json
-      - .github/profile/templates/**
+      - .github/workflows/profile-refresh.yml
+      - .github/profile/update-now.mjs
 
 concurrency:
-  group: profile-snake
+  group: profile-refresh
   cancel-in-progress: false
 
 permissions:
@@ -22,37 +20,24 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
-      - name: Check out profile source
+      - name: Check out repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - name: Generate contribution animation
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/raw-snake.svg?color_snake=#a2523e&color_dots=#e9e2d4,#edc7b3,#dba080,#b97558,#8b523d
-
-      - name: Install renderer dependencies
-        run: npm ci --prefix .github/profile --no-audit --no-fund
-
-      - name: Render public project cards and development log
-        run: node .github/profile/render.mjs
+      - name: Update Now section
+        run: node .github/profile/update-now.mjs
         env:
           GH_TOKEN: ${{ github.token }}
 
-      - name: Publish refreshed profile assets
+      - name: Commit updated READMEs
         uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
         with:
           script: |
             const fs = require('node:fs/promises');
             const { owner, repo } = context.repo;
-            const files = JSON.parse(await fs.readFile('.github/profile/generated-files.json', 'utf8'));
-            if (!files.every(file => ['README.md', 'README.zh-CN.md'].includes(file) || /^assets\/[a-z0-9-]+\.(svg|json)$/.test(file))) {
-              throw new Error('Unexpected generated file path.');
-            }
-            const blobs = await Promise.all(files.map(async file => {
+            const files = ['README.md', 'README.zh-CN.md'];
+            const blobs = await Promise.all(files.map(async (file) => {
               const content = await fs.readFile(file, 'base64');
               const { data } = await github.rest.git.createBlob({ owner, repo, content, encoding: 'base64' });
               return { path: file, mode: '100644', type: 'blob', sha: data.sha };
@@ -63,7 +48,11 @@ jobs:
               const { data: tree } = await github.rest.git.createTree({ owner, repo, base_tree: parent.tree.sha, tree: blobs });
               if (tree.sha === parent.tree.sha) return;
               const { data: commit } = await github.rest.git.createCommit({
-                owner, repo, message: 'Refresh public GitHub profile cards', tree: tree.sha, parents: [ref.object.sha]
+                owner,
+                repo,
+                message: 'Update Now section',
+                tree: tree.sha,
+                parents: [ref.object.sha],
               });
               try {
                 await github.rest.git.updateRef({ owner, repo, ref: 'heads/main', sha: commit.sha, force: false });
