@@ -12,13 +12,13 @@
   <a href="https://lisalove.me"><code>BLOG</code></a>
 </p>
 
-<a href="https://github.com/Trovoy/NeatLive">
+<a href="https://github.com/Trovoy/colab-pilot">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/now-mobile-dark-transparent.svg">
   <source media="(max-width: 600px)" srcset="./assets/now-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/now-light-transparent.svg">
-  <img alt="正在做：NeatLive——NeatLive 0.1.4（2026-12-17）。" src="./assets/now-light-transparent.svg" width="100%">
+  <img alt="正在做：colab-pilot——Add Telegram Bot setup and command cheatsheet to README（2026-12-20）。" src="./assets/now-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -83,7 +83,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="近 12 个月：655 次贡献，52 天有提交，最长连续 20 天，共获得 45 颗星。" src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="近 12 个月：670 次贡献，53 天有提交，最长连续 20 天，共获得 47 颗星。" src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>小工具，慢慢做。</sub></p>

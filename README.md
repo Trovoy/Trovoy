@@ -12,13 +12,13 @@
   <a href="https://lisalove.me"><code>BLOG</code></a>
 </p>
 
-<a href="https://github.com/Trovoy/NeatLive">
+<a href="https://github.com/Trovoy/colab-pilot">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/now-mobile-dark-transparent.svg">
   <source media="(max-width: 600px)" srcset="./assets/now-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/now-light-transparent.svg">
-  <img alt="Now building: NeatLive — NeatLive 0.1.4 (2026-12-17, 60 commits this week)." src="./assets/now-light-transparent.svg" width="100%">
+  <img alt="Now building: colab-pilot — Add Telegram Bot setup and command cheatsheet to README (2026-12-20, 4 commits this week)." src="./assets/now-light-transparent.svg" width="100%">
 </picture>
 </a>
 
@@ -83,7 +83,7 @@
   <source media="(max-width: 600px)" srcset="./assets/numbers-mobile-light-transparent.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark-transparent.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/numbers-light-transparent.svg">
-  <img alt="Last 12 months: 655 contributions, 52 active days, longest streak 20 days, 45 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
+  <img alt="Last 12 months: 670 contributions, 53 active days, longest streak 20 days, 47 stars earned." src="./assets/numbers-light-transparent.svg" width="100%">
 </picture>
 
 <p align="center"><sub>Building small tools.</sub></p>
