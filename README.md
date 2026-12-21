@@ -18,6 +18,8 @@
   </a>
 </p>
 
+<p align="center"><sub>PGP <code>54BA C28A C090 23D2 A8E6 &nbsp;CB66 AA56 F558 7C8C 46CB</code> · <a href="https://github.com/Trovoy.gpg">Public Key</a></sub></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-v3-dark.svg">
