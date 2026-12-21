@@ -57,7 +57,7 @@ function getTaipeiHour(iso) {
   return h === 24 ? 0 : h;
 }
 
-function cleanMessage(raw, maxLen = 72) {
+function cleanMessage(raw, maxLen = 88) {
   const firstLine = String(raw || '').split(/\r?\n/)[0].trim().replace(/\s+/g, ' ');
   const truncated = firstLine.length > maxLen ? `${firstLine.slice(0, maxLen - 1).trimEnd()}…` : firstLine;
   return truncated.replace(/([*_`\[\]<>|])/g, '\\$1');
@@ -66,38 +66,54 @@ function cleanMessage(raw, maxLen = 72) {
 function classifyRhythm(hours) {
   const sumRange = (list) => list.reduce((acc, h) => acc + (hours[h] || 0), 0);
   const buckets = [
-    { label: 'night owl · UTC+8', count: sumRange([21, 22, 23, 0, 1, 2]) },
-    { label: 'evening · UTC+8', count: sumRange([17, 18, 19, 20]) },
-    { label: 'afternoon · UTC+8', count: sumRange([12, 13, 14, 15, 16]) },
-    { label: 'early bird · UTC+8', count: sumRange([6, 7, 8, 9, 10, 11]) },
+    { en: 'night owl · UTC+8', zh: '深夜活跃 · UTC+8', count: sumRange([21, 22, 23, 0, 1, 2]) },
+    { en: 'evening · UTC+8', zh: '晚间活跃 · UTC+8', count: sumRange([17, 18, 19, 20]) },
+    { en: 'afternoon · UTC+8', zh: '午后活跃 · UTC+8', count: sumRange([12, 13, 14, 15, 16]) },
+    { en: 'early bird · UTC+8', zh: '上午活跃 · UTC+8', count: sumRange([6, 7, 8, 9, 10, 11]) },
   ];
   buckets.sort((a, b) => b.count - a.count);
-  return buckets[0].count > 0 ? buckets[0].label : 'UTC+8';
+  return buckets[0].count > 0 ? buckets[0] : { en: 'UTC+8', zh: 'UTC+8' };
 }
 
-function renderStatsSvg(theme, metrics, hours, rhythmLabel) {
+function renderStatsSvg(theme, lang, metrics, hours, rhythm) {
   const dark = theme === 'dark';
-  const fg = dark ? '#e6edf3' : '#1f2328';
+  const zh = lang === 'zh';
+  const fg = dark ? '#f0f6fc' : '#1f2328';
   const muted = dark ? '#8b949e' : '#656d76';
   const subtle = dark ? '#6e7681' : '#8b949e';
   const line = dark ? '#21262d' : '#eaeef2';
   const barEmpty = dark ? '#21262d' : '#d8dee4';
-  const accent = dark ? '#56b38b' : '#3d8b6c';
+  const accent = dark ? '#f0f6fc' : '#1f2328';
   const mid = dark ? '#6e7681' : '#8b949e';
+  const labelFont = zh
+    ? "-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', ui-monospace, monospace"
+    : 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace';
+  const monoFont = 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace';
 
   const rows = [
-    { k: 'public repos', v: String(metrics.publicRepos), highlight: false },
-    { k: 'stars earned', v: String(metrics.stars), highlight: false },
-    { k: 'commits (1y)', v: metrics.commitsYear !== null ? String(metrics.commitsYear) : `${metrics.recentSampled}+`, highlight: false },
-    { k: 'longest streak', v: metrics.longestStreak !== null ? `${metrics.longestStreak} days` : `${metrics.activeRepos} repos`, highlight: true },
-    { k: 'last push', v: metrics.lastPush, highlight: false },
+    { k: zh ? '公开仓库' : 'public repos', v: String(metrics.publicRepos) },
+    { k: zh ? '获得星标' : 'stars earned', v: String(metrics.stars) },
+    {
+      k: zh ? '近一年提交' : 'commits (1y)',
+      v: metrics.commitsYear !== null ? String(metrics.commitsYear) : `${metrics.recentSampled}+`,
+    },
+    {
+      k: zh ? '最长连续' : 'longest streak',
+      v:
+        metrics.longestStreak !== null
+          ? zh
+            ? `${metrics.longestStreak} 天`
+            : `${metrics.longestStreak} days`
+          : String(metrics.activeRepos),
+    },
+    { k: zh ? '最近推送' : 'last push', v: metrics.lastPush },
   ];
 
   const rowMarkup = rows
     .map((r, i) => {
       const y = 16 + i * 24;
       const divider = i < rows.length - 1 ? `<line x1="0" y1="${y + 8}" x2="340" y2="${y + 8}" stroke="${line}"/>` : '';
-      return `<text x="0" y="${y}" fill="${muted}">${r.k}</text><text x="340" y="${y}" text-anchor="end" fill="${r.highlight ? accent : fg}" font-weight="600">${r.v}</text>${divider}`;
+      return `<text x="0" y="${y}" font-family="${labelFont}" fill="${muted}">${r.k}</text><text x="340" y="${y}" text-anchor="end" font-family="${monoFont}" fill="${fg}" font-weight="600">${r.v}</text>${divider}`;
     })
     .join('\n      ');
 
@@ -108,13 +124,17 @@ function renderStatsSvg(theme, metrics, hours, rhythmLabel) {
       const height = count === 0 ? 3 : Math.max(5, Math.round(ratio * 58));
       const x = h * 14 + 2;
       const fill = count === 0 ? barEmpty : ratio >= 0.55 ? accent : mid;
-      const opacity = count === 0 ? 0.65 : ratio >= 0.55 ? (0.65 + ratio * 0.35).toFixed(2) : (0.4 + ratio * 0.45).toFixed(2);
+      const opacity =
+        count === 0 ? 0.6 : ratio >= 0.55 ? (0.65 + ratio * 0.35).toFixed(2) : (0.4 + ratio * 0.4).toFixed(2);
       const delay = (h * 0.025).toFixed(2);
       return `<rect class="bar" x="${x}" y="${-height}" width="8" height="${height}" rx="2" fill="${fill}" opacity="${opacity}" style="animation-delay:${delay}s"/>`;
     })
     .join('\n      ');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="128" viewBox="0 0 760 128" role="img" aria-label="Troy GitHub summary and 24-hour coding rhythm">
+  const rhythmTitle = zh ? '写代码节律' : 'coding rhythm';
+  const rhythmBadge = zh ? rhythm.zh : rhythm.en;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="128" viewBox="0 0 760 128" role="img" aria-label="${zh ? 'GitHub 概览与 24 小时写代码节律' : 'Troy GitHub summary and 24-hour coding rhythm'}">
   <style>
     @keyframes rise {
       from { transform: scaleY(0); }
@@ -129,18 +149,16 @@ function renderStatsSvg(theme, metrics, hours, rhythmLabel) {
       .bar { animation: none; }
     }
   </style>
-  <!-- Left: Minimal Key-Value Ledger -->
-  <g transform="translate(10, 4)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+  <g transform="translate(10, 4)" font-size="11.5">
       ${rowMarkup}
   </g>
-  <!-- Right: 24h Coding Rhythm -->
-  <g transform="translate(410, 4)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-    <text x="0" y="16" font-size="11.5" fill="${muted}">coding rhythm</text>
-    <text x="336" y="16" text-anchor="end" font-size="11.5" fill="${accent}" font-weight="600">${rhythmLabel}</text>
+  <g transform="translate(410, 4)">
+    <text x="0" y="16" font-family="${labelFont}" font-size="11.5" fill="${muted}">${rhythmTitle}</text>
+    <text x="336" y="16" text-anchor="end" font-family="${labelFont}" font-size="11.5" fill="${fg}" font-weight="600">${rhythmBadge}</text>
     <g transform="translate(0, 92)">
       ${barsMarkup}
     </g>
-    <g font-size="10" fill="${subtle}">
+    <g font-family="${monoFont}" font-size="10" fill="${subtle}">
       <text x="2" y="112">00h</text>
       <text x="86" y="112">06h</text>
       <text x="170" y="112">12h</text>
@@ -164,8 +182,7 @@ async function collect() {
     throw new Error('No active public repositories found.');
   }
 
-  // Fetch recent commits across up to 8 most recently pushed repos for activity list + 24h rhythm
-  const sampledRepos = nonProfile.slice(0, 8);
+  const sampledRepos = nonProfile.slice(0, 10);
   const commitLists = await Promise.all(
     sampledRepos.map(async (repo) => {
       try {
@@ -179,7 +196,7 @@ async function collect() {
 
   const activity = commitLists
     .filter((entry) => entry.commits.length > 0)
-    .slice(0, 3)
+    .slice(0, 6)
     .map(({ repo, commits }) => {
       const last = commits[0];
       return {
@@ -204,7 +221,6 @@ async function collect() {
     }
   }
 
-  // Optional GraphQL calendar stats (available in GitHub Actions via GH_TOKEN)
   let commitsYear = null;
   let longestStreak = null;
   const cal = await graphql(
@@ -234,7 +250,7 @@ async function collect() {
     lastPush: activity[0]?.date || formatDay(nonProfile[0].pushed_at),
   };
 
-  return { activity, metrics, hours, rhythmLabel: classifyRhythm(hours) };
+  return { activity, metrics, hours, rhythm: classifyRhythm(hours) };
 }
 
 async function updateBlock(fileName, content) {
@@ -252,11 +268,13 @@ async function updateBlock(fileName, content) {
   return false;
 }
 
-const { activity, metrics, hours, rhythmLabel } = await collect();
+const { activity, metrics, hours, rhythm } = await collect();
 
 await fs.mkdir(path.join(root, 'assets'), { recursive: true });
-await fs.writeFile(path.join(root, 'assets/stats-light.svg'), renderStatsSvg('light', metrics, hours, rhythmLabel), 'utf8');
-await fs.writeFile(path.join(root, 'assets/stats-dark.svg'), renderStatsSvg('dark', metrics, hours, rhythmLabel), 'utf8');
+await fs.writeFile(path.join(root, 'assets/stats-light.svg'), renderStatsSvg('light', 'en', metrics, hours, rhythm), 'utf8');
+await fs.writeFile(path.join(root, 'assets/stats-dark.svg'), renderStatsSvg('dark', 'en', metrics, hours, rhythm), 'utf8');
+await fs.writeFile(path.join(root, 'assets/stats-zh-light.svg'), renderStatsSvg('light', 'zh', metrics, hours, rhythm), 'utf8');
+await fs.writeFile(path.join(root, 'assets/stats-zh-dark.svg'), renderStatsSvg('dark', 'zh', metrics, hours, rhythm), 'utf8');
 
 const lines = activity
   .map((it) => `- [**${it.repo}**](${it.url}) — *${it.message}* · [\`${it.date}\`](${it.commitUrl})`)
@@ -266,5 +284,5 @@ const changedEn = await updateBlock('README.md', lines);
 const changedZh = await updateBlock('README.zh-CN.md', lines);
 
 console.log(
-  `Refreshed stats (${metrics.publicRepos} repos, ${metrics.stars} stars, ${rhythmLabel}) & activity (${activity.map((i) => i.repo).join(', ')}) | README.md=${changedEn}, README.zh-CN.md=${changedZh}`
+  `Refreshed stats (${metrics.publicRepos} repos, ${metrics.stars} stars, ${rhythm.en}) & ${activity.length} activity items | README.md=${changedEn}, README.zh-CN.md=${changedZh}`
 );

@@ -36,7 +36,14 @@ jobs:
           script: |
             const fs = require('node:fs/promises');
             const { owner, repo } = context.repo;
-            const files = ['README.md', 'README.zh-CN.md', 'assets/stats-light.svg', 'assets/stats-dark.svg'];
+            const files = [
+              'README.md',
+              'README.zh-CN.md',
+              'assets/stats-light.svg',
+              'assets/stats-dark.svg',
+              'assets/stats-zh-light.svg',
+              'assets/stats-zh-dark.svg',
+            ];
             const blobs = await Promise.all(files.map(async (file) => {
               const content = await fs.readFile(file, 'base64');
               const { data } = await github.rest.git.createBlob({ owner, repo, content, encoding: 'base64' });

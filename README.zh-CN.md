@@ -2,32 +2,35 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="Troy — I make small things." src="./assets/hero-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-zh-light.svg">
+    <img alt="Troy — 做一些小东西。" src="./assets/hero-zh-light.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://lisalove.me">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-blog-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-blog-light.svg">
-      <img alt="blog — lisalove.me" src="./assets/btn-blog-light.svg" height="32">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-blog-zh-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-blog-zh-light.svg">
+      <img alt="博客 — lisalove.me" src="./assets/btn-blog-zh-light.svg" height="32">
     </picture>
   </a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-    <img alt="GitHub 概览与 24 小时写代码节律" src="./assets/stats-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-zh-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-zh-light.svg">
+    <img alt="GitHub 概览与 24 小时写代码节律" src="./assets/stats-zh-light.svg" width="100%">
   </picture>
 </p>
 
 <!-- ACTIVITY:START -->
-- [**will-it-rain**](https://github.com/Trovoy/will-it-rain) — *feat(scripting): add Apple WeatherKit zero-config fallback & overseas a…* · [`2026-12-21`](https://github.com/Trovoy/will-it-rain/commit/9810727de995425552ab9cd655ff3fa1bf7eff0b)
+- [**will-it-rain**](https://github.com/Trovoy/will-it-rain) — *feat(scripting): add Apple WeatherKit zero-config fallback & overseas auto-switch* · [`2026-12-21`](https://github.com/Trovoy/will-it-rain/commit/9810727de995425552ab9cd655ff3fa1bf7eff0b)
 - [**colab-pilot**](https://github.com/Trovoy/colab-pilot) — *Sync README, CHANGELOG, and docs with PR #2 (v0.8.0)* · [`2026-12-21`](https://github.com/Trovoy/colab-pilot/commit/8f231506525fe69f72b92d9211f5430dbbf07115)
 - [**Trowoy-Rules**](https://github.com/Trovoy/Trowoy-Rules) — *Add MITNC-1.0 license for root routing lists and docs* · [`2026-12-20`](https://github.com/Trovoy/Trowoy-Rules/commit/e2d5f253ed9cb6431ea84b668ba230cf471ffd47)
+- [**NeatLive**](https://github.com/Trovoy/NeatLive) — *NeatLive 0.1.4* · [`2026-12-17`](https://github.com/Trovoy/NeatLive/commit/3d0c67944bafc4c37d8b52f6fbb6502e06ff4603)
+- [**yuguang-updates**](https://github.com/Trovoy/yuguang-updates) — *Firmware 1.2.0: 13 new effects, startup light* · [`2026-11-27`](https://github.com/Trovoy/yuguang-updates/commit/14eb17e054b8b6914d58f15c615e8b9a52b7f8aa)
+- [**afterglow**](https://github.com/Trovoy/afterglow) — *0.4.5：扫描只列 USB 串口，不再把蓝牙等虚拟串口误报成「读不到板子」* · [`2026-11-24`](https://github.com/Trovoy/afterglow/commit/7576f02b036af77c5cf4e522a2a1ed2a95127189)
 <!-- ACTIVITY:END -->

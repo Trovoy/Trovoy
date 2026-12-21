@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="32" viewBox="0 0 206 32" role="img" aria-label="博客 — lisalove.me">
+  <style>
+    @keyframes starSpin {
+      0%, 78%, 100% { transform: rotate(0deg); }
+      89% { transform: rotate(45deg); }
+    }
+    .star {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: starSpin 5s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .star { animation: none; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="205" height="31" rx="4" fill="none" stroke="#30363d" stroke-dasharray="3 2"/>
+  <g transform="translate(20, 16)">
+    <path class="star" d="M0 -5 L1.3 -1.3 L5 0 L1.3 1.3 L0 5 L-1.3 1.3 L-5 0 L-1.3 -1.3 Z" fill="#e6edf3"/>
+  </g>
+  <text x="35" y="20" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#8b949e">博客</text>
+  <line x1="72" y1="9" x2="72" y2="23" stroke="#30363d" stroke-width="1"/>
+  <text x="84" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" fill="#e6edf3">lisalove.me</text>
+  <text x="180" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">↗</text>
+</svg>
