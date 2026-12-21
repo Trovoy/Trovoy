@@ -2,9 +2,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-flap-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-flap-light.svg">
-    <img alt="Troy — I make small things." src="./assets/hero-flap-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-flap3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-flap3-light.svg">
+    <img alt="Troy — I make small things." src="./assets/hero-flap3-light.svg" width="100%">
   </picture>
 </p>
 
