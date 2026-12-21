@@ -25,18 +25,18 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - name: Update Now section
+      - name: Update profile stats and activity
         run: node .github/profile/update-now.mjs
         env:
           GH_TOKEN: ${{ github.token }}
 
-      - name: Commit updated READMEs
+      - name: Commit updated profile
         uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
         with:
           script: |
             const fs = require('node:fs/promises');
             const { owner, repo } = context.repo;
-            const files = ['README.md', 'README.zh-CN.md'];
+            const files = ['README.md', 'README.zh-CN.md', 'assets/stats-light.svg', 'assets/stats-dark.svg'];
             const blobs = await Promise.all(files.map(async (file) => {
               const content = await fs.readFile(file, 'base64');
               const { data } = await github.rest.git.createBlob({ owner, repo, content, encoding: 'base64' });

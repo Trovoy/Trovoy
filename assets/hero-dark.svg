@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="106" viewBox="0 0 760 106" role="img" aria-label="Troy — I make small things.">
+  <style>
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.55; }
+      70% { transform: scale(2.5); opacity: 0; }
+      100% { transform: scale(2.5); opacity: 0; }
+    }
+    @keyframes caret {
+      0%, 48% { opacity: 0.8; }
+      52%, 100% { opacity: 0.12; }
+    }
+    .title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 35px;
+      font-weight: 400;
+      letter-spacing: -0.4px;
+      fill: #f0f6fc;
+    }
+    .sub {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      letter-spacing: 0.2px;
+      fill: #8b949e;
+    }
+    .dot-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      fill: #56b38b;
+      animation: pulseRing 2.6s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+    }
+    .dot-core { fill: #56b38b; }
+    .caret {
+      fill: #8b949e;
+      animation: caret 1.15s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .dot-ring, .caret { animation: none; }
+      .dot-ring { opacity: 0; }
+    }
+  </style>
+  <text x="380" y="48" text-anchor="middle" class="title">I make small things.</text>
+  <g transform="translate(0, 82)">
+    <circle cx="204" cy="-4" r="3.4" class="dot-ring"/>
+    <circle cx="204" cy="-4" r="3.2" class="dot-core"/>
+    <text x="380" y="0" text-anchor="middle" class="sub">Troy · desktop · hardware · quiet utilities</text>
+    <rect x="551" y="-11" width="1.6" height="13" rx="0.8" class="caret"/>
+  </g>
+</svg>
