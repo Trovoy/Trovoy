@@ -39,10 +39,10 @@ jobs:
             const files = [
               'README.md',
               'README.zh-CN.md',
-              'assets/stats-light.svg',
-              'assets/stats-dark.svg',
-              'assets/stats-zh-light.svg',
-              'assets/stats-zh-dark.svg',
+              'assets/stats-v2-light.svg',
+              'assets/stats-v2-dark.svg',
+              'assets/stats-v2-zh-light.svg',
+              'assets/stats-v2-zh-dark.svg',
             ];
             const blobs = await Promise.all(files.map(async (file) => {
               const content = await fs.readFile(file, 'base64');

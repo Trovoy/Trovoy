@@ -2,27 +2,27 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=3">
-    <img alt="Troy — I make small things." src="./assets/hero-light.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-rot-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-rot-light.svg">
+    <img alt="Troy — I make small things." src="./assets/hero-rot-light.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <a href="https://lisalove.me">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-blog-dark.svg?v=3">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-blog-light.svg?v=3">
-      <img alt="blog — lisalove.me" src="./assets/btn-blog-light.svg?v=3" height="32">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-blog-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-blog-light.svg">
+      <img alt="blog — lisalove.me" src="./assets/btn-blog-light.svg" height="32">
     </picture>
   </a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg?v=3">
-    <img alt="GitHub summary and 24-hour coding rhythm" src="./assets/stats-light.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-v2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-v2-light.svg">
+    <img alt="GitHub summary and 24-hour coding rhythm" src="./assets/stats-v2-light.svg" width="100%">
   </picture>
 </p>
 

@@ -22,12 +22,12 @@
       letter-spacing: -0.4px;
       fill: #f0f6fc;
       opacity: 0;
-      animation: cycle 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      animation: cycle 8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
     }
     .p1 { animation-delay: 0s; opacity: 1; }
-    .p2 { animation-delay: -9s; }
-    .p3 { animation-delay: -6s; }
-    .p4 { animation-delay: -3s; }
+    .p2 { animation-delay: -6s; }
+    .p3 { animation-delay: -4s; }
+    .p4 { animation-delay: -2s; }
     .sub {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 12.5px;

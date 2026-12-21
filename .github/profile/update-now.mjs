@@ -272,10 +272,10 @@ async function updateBlock(fileName, content) {
 const { activity, metrics, hours, rhythm } = await collect();
 
 await fs.mkdir(path.join(root, 'assets'), { recursive: true });
-await fs.writeFile(path.join(root, 'assets/stats-light.svg'), renderStatsSvg('light', 'en', metrics, hours, rhythm), 'utf8');
-await fs.writeFile(path.join(root, 'assets/stats-dark.svg'), renderStatsSvg('dark', 'en', metrics, hours, rhythm), 'utf8');
-await fs.writeFile(path.join(root, 'assets/stats-zh-light.svg'), renderStatsSvg('light', 'zh', metrics, hours, rhythm), 'utf8');
-await fs.writeFile(path.join(root, 'assets/stats-zh-dark.svg'), renderStatsSvg('dark', 'zh', metrics, hours, rhythm), 'utf8');
+await fs.writeFile(path.join(root, 'assets/stats-v2-light.svg'), renderStatsSvg('light', 'en', metrics, hours, rhythm), 'utf8');
+await fs.writeFile(path.join(root, 'assets/stats-v2-dark.svg'), renderStatsSvg('dark', 'en', metrics, hours, rhythm), 'utf8');
+await fs.writeFile(path.join(root, 'assets/stats-v2-zh-light.svg'), renderStatsSvg('light', 'zh', metrics, hours, rhythm), 'utf8');
+await fs.writeFile(path.join(root, 'assets/stats-v2-zh-dark.svg'), renderStatsSvg('dark', 'zh', metrics, hours, rhythm), 'utf8');
 
 const lines = activity
   .map((it) => `- [**${it.repo}**](${it.url}) — *${it.message}* · [\`${it.date}\`](${it.commitUrl})`)

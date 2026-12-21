@@ -20,29 +20,29 @@
       font-size: 31px;
       font-weight: 400;
       letter-spacing: 1.2px;
-      fill: #1f2328;
+      fill: #f0f6fc;
       opacity: 0;
-      animation: cycle 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      animation: cycle 8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
     }
     .p1 { animation-delay: 0s; opacity: 1; }
-    .p2 { animation-delay: -9s; }
-    .p3 { animation-delay: -6s; }
-    .p4 { animation-delay: -3s; }
+    .p2 { animation-delay: -6s; }
+    .p3 { animation-delay: -4s; }
+    .p4 { animation-delay: -2s; }
     .sub {
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
       font-size: 12.5px;
       letter-spacing: 0.4px;
-      fill: #57606a;
+      fill: #8b949e;
     }
     .dot-ring {
       transform-box: fill-box;
       transform-origin: center;
-      fill: #1f2328;
+      fill: #e6edf3;
       animation: pulseRing 2.6s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
     }
-    .dot-core { fill: #1f2328; }
+    .dot-core { fill: #e6edf3; }
     .caret {
-      fill: #57606a;
+      fill: #8b949e;
       animation: caret 1.15s ease-in-out infinite;
     }
     @media (prefers-reduced-motion: reduce) {
