@@ -29,7 +29,7 @@
 </p>
 
 <!-- ACTIVITY:START -->
-- [**colab-pilot**](https://github.com/Trovoy/colab-pilot) — *feat(telegram): add A100 40G+ and 80G quick buttons and command tiers (#9)* · [`2026-12-25`](https://github.com/Trovoy/colab-pilot/commit/1855139298af8e3e677d521ee26a13554a0637fc)
+- [**colab-pilot**](https://github.com/Trovoy/colab-pilot) — *feat(settings): allow raising max\_session\_cu while a session is active (#10)* · [`2026-12-26`](https://github.com/Trovoy/colab-pilot/commit/11a6cf5d7befd0199b9880b3015cecd6f44e6316)
 - [**will-it-rain**](https://github.com/Trovoy/will-it-rain) — *fix: comprehensive review fixes across Scripting, Scriptable & Worker* · [`2026-12-22`](https://github.com/Trovoy/will-it-rain/commit/59fdfd9bfbe3ac54083f5278b8c7f402b05af29b)
 - [**Troy**](https://github.com/Trovoy/Troy) — *Add LobeColor.json file* · [`2026-08-06`](https://github.com/Trovoy/Troy/commit/b09538403bb70cc1acfb58246cfee4e1c2d52bcd)
 - [**Weibo_Checkin**](https://github.com/Trovoy/Weibo_Checkin) — *Treat NodeSeek bot checks as unconfirmed and reuse today's check-in* · [`2026-11-22`](https://github.com/Trovoy/Weibo_Checkin/commit/7e0c02859c8d7c872c490c7b7c5a7deb29ed2e2a)
